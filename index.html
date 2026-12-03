@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Buena Mesa | Restaurante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#inicio" class="logo">La Buena Mesa</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>Sabores que enamoran</h1>
+      <p>Cocina casera con ingredientes frescos, en el corazón de la ciudad.</p>
+      <a href="#menu" class="btn">Ver el menú</a>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Nuestro Menú</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Entrantes</h3>
+        <p>Croquetas caseras</p>
+        <span>6,50 €</span>
+      </div>
+      <div class="menu-item">
+        <h3>Entrantes</h3>
+        <p>Ensalada de la huerta</p>
+        <span>7,00 €</span>
+      </div>
+      <div class="menu-item">
+        <h3>Platos principales</h3>
+        <p>Paella de mariscos</p>
+        <span>14,00 €</span>
+      </div>
+      <div class="menu-item">
+        <h3>Platos principales</h3>
+        <p>Solomillo a la pimienta</p>
+        <span>16,50 €</span>
+      </div>
+      <div class="menu-item">
+        <h3>Postres</h3>
+        <p>Tarta de queso casera</p>
+        <span>5,00 €</span>
+      </div>
+      <div class="menu-item">
+        <h3>Postres</h3>
+        <p>Flan de huevo</p>
+        <span>4,50 €</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      Desde 2005 ofrecemos cocina tradicional elaborada al momento,
+      con productos de proximidad y mucho cariño. Un lugar pensado para
+      disfrutar en familia o con amigos.
+    </p>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <p><strong>Dirección:</strong> Calle Mayor 12, Madrid</p>
+        <p><strong>Teléfono:</strong> 912 345 678</p>
+        <p><strong>Horario:</strong> Martes a Domingo, 12:00 - 23:00</p>
+      </div>
+      <form class="contacto-form" id="contactForm">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu email" required>
+        <textarea name="mensaje" placeholder="Tu mensaje" rows="4" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 La Buena Mesa. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="codigo.js"></script>
+</body>
+</html>
